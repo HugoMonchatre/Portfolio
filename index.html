@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hugo Monchâtre — Dev Full Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // inline minimal pour éviter le flash de thème au chargement
+    (function() { document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark'); })();
+  </script>
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <div class="wrap">
+
+    <!-- nav -->
+    <nav>
+      <div class="logo"><span>DEV</span>.portfolio</div>
+      <ul class="nav-links">
+        <li><a href="#projets">work</a></li>
+        <li><a href="#stack">stack</a></li>
+        <li><a href="#about">about</a></li>
+        <li><a href="#about" class="nav-available"><span class="nav-dot"></span>open to work</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" title="Toggle theme" aria-label="Toggle light/dark mode">◐</button>
+    </nav>
+
+    <!-- hero -->
+    <section class="hero">
+      <div class="hero-tag">full stack — plutôt front</div>
+      <h1 class="hero-title">
+        <div>Hugo</div>
+        <div class="line2">Monchâtre<span class="accent">.</span></div>
+      </h1>
+      <p class="hero-sub">
+        Je construis des interfaces qui <em>respirent</em> et qui sont lisibles.<br>
+        Du pixel au serveur.
+      </p>
+      <div class="hero-cta">
+        <button class="btn-primary" id="btn-projets">Voir mes projets</button>
+        <button class="btn-ghost" id="btn-contact">Me contacter</button>
+        <span class="scroll-hint">scroll</span>
+      </div>
+    </section>
+
+    <!-- petits chiffres -->
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-n">2<span class="acc">+</span></div>
+        <div class="stat-l">ans d'xp</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n">6<span class="acc">+</span></div>
+        <div class="stat-l">projets</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n">∞</div>
+        <div class="stat-l">lignes à écrire</div>
+      </div>
+    </div>
+
+    <!-- stack -->
+    <section id="stack">
+      <div class="sec-label"><span>stack</span></div>
+      <div class="stack-grid">
+
+        <div class="stack-item front">
+          <div class="si-label">Front-end</div>
+          <div class="si-name">React / Next.js</div>
+          <div class="si-desc">SSR, App Router, composants réutilisables autant que possible.</div>
+          <div class="si-bar"></div>
+        </div>
+
+        <div class="stack-item front">
+          <div class="si-label">Styling</div>
+          <div class="si-name">Tailwind CSS</div>
+          <!-- j'utilise aussi du CSS vanilla quand tailwind devient ingérable -->
+          <div class="si-desc">Utility-first, dark mode, responsive. Parfois du CSS vanilla quand c'est plus simple.</div>
+          <div class="si-bar"></div>
+        </div>
+
+        <div class="stack-item back orange">
+          <div class="si-label">Back-end</div>
+          <div class="si-name">Node.js</div>
+          <div class="si-desc">Express, APIs REST, quelques WebSockets.</div>
+          <div class="si-bar"></div>
+        </div>
+
+        <div class="stack-item back orange">
+          <div class="si-label">Typage</div>
+          <div class="si-name">TypeScript</div>
+          <div class="si-desc">Full-stack typé autant que possible. Moins de <code>any</code> qu'avant.</div>
+          <div class="si-bar"></div>
+        </div>
+
+        <div class="stack-item front">
+          <div class="si-label">Tests</div>
+          <div class="si-name">Vitest / Jest</div>
+          <div class="si-desc">Tests unitaires et d'intégration.</div>
+          <div class="si-bar"></div>
+        </div>
+
+        <div class="stack-item front">
+          <div class="si-label">Tooling</div>
+          <div class="si-name">Git / CI</div>
+          <div class="si-desc">Branches, PRs, GitHub Actions.</div>
+          <div class="si-bar"></div>
+        </div>
+
+        <div class="stack-item back orange">
+          <div class="si-label">Déploiement</div>
+          <div class="si-name">Docker / Vercel</div>
+          <div class="si-desc">Conteneurs pour le back, Vercel pour le front. Quelques passages par un VPS aussi.</div>
+          <div class="si-bar"></div>
+        </div>
+
+        <div class="stack-item back orange">
+          <div class="si-label">Design</div>
+          <div class="si-name">Figma</div>
+          <div class="si-desc">Maquettes, composants, handoff. Assez à l'aise pour travailler seul ou avec un designer.</div>
+          <div class="si-bar"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- projets -->
+    <section id="projets" class="section-projets">
+      <div class="sec-label"><span>projets récents</span></div>
+
+      <div class="proj-list">
+
+        <a class="proj" href="https://dofhub.com" target="_blank" rel="noopener noreferrer">
+          <div class="proj-info">
+            <div class="proj-num">01 —</div>
+            <div class="proj-title">Dofhub</div>
+            <div class="proj-desc">
+              Plateforme web complète développée en collaboration pour accompagner les joueurs de Dofus. Le site propose des guides détaillés, des astuces de gameplay et un partage d'expérience pour faciliter l'apprentissage du jeu — +1 500 joueurs inscrits.
+            </div>
+          </div>
+          <div class="proj-right">
+            <span class="proj-status live"><span class="status-dot"></span>en ligne</span>
+            <div class="tags">
+              <span class="tag green">React</span>
+              <span class="tag orange">TypeScript</span>
+              <span class="tag orange">Docker</span>
+            </div>
+            <span class="arrow">↗</span>
+          </div>
+        </a>
+
+        <a class="proj" href="https://github.com/HugoMonchatre/hackathon-les-4-fantastiques" target="_blank" rel="noopener noreferrer">
+          <div class="proj-info">
+            <div class="proj-num">02 —</div>
+            <div class="proj-title">Hackathon back to the future</div>
+            <div class="proj-desc">
+              Hackathon de 29h en équipe (5 pers.), thème voyage dans le temps. On a créé une app de navigation routière style Moyen Âge avec React + API GraphHopper — optimisée mobile. Prix coup de cœur du Jury face au campus de La Loupe.
+            </div>
+          </div>
+          <div class="proj-right">
+            <span class="proj-status repo">GitHub ↗</span>
+            <div class="tags">
+              <span class="tag green">React</span>
+              <span class="tag orange">CSS</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="proj" href="https://github.com/HugoMonchatre/SW-def" target="_blank" rel="noopener noreferrer">
+          <div class="proj-info">
+            <div class="proj-num">03 —</div>
+            <div class="proj-title">SW-def</div>
+            <div class="proj-desc">
+              Plateforme web en cours de développement permettant d'analyser les fichiers JSON des joueurs (~350k lignes), contenant l'état complet de leur compte. Extraction et traitement des données pour générer des graphiques et tendances afin d'aider le joueur.
+            </div>
+          </div>
+          <div class="proj-right">
+            <span class="proj-status repo">GitHub ↗</span>
+            <div class="tags">
+              <span class="tag orange">Node.js</span>
+              <span class="tag green">React</span>
+              <span class="tag green">Axios</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+      <p class="proj-more">D'autres projets arrivent bientôt —</p>
+    </section>
+
+    <!-- about -->
+    <section id="about">
+      <div class="sec-label"><span>à propos</span></div>
+      <div class="about-grid">
+
+        <p class="about-txt">
+          Dev full stack avec un vrai faible pour le front.<br><br>
+          J'aime les interfaces qui ont l'air simples mais qui cachent du boulot —
+          le genre de truc où l'animation dure 200ms exactement parce que 150 c'était trop rapide
+          et 300 trop lent.<br><br>
+        </p>
+
+        <div class="about-meta">
+          <div class="meta-row">
+            <span class="meta-k">Localisation</span>
+            <span class="meta-v">Chartres, FR 🇫🇷</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-k">Dispo</span>
+            <span class="meta-v available">● Ouvert aux offres</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-k">Mode</span>
+            <span class="meta-v">Présentiel / Remote / Hybride</span>
+          </div>
+          <div class="meta-row last">
+            <span class="meta-k">Langues</span>
+            <span class="meta-v">FR / EN</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- cv -->
+    <section class="cv-section">
+      <div class="sec-label"><span>curriculum vitae</span></div>
+      <div class="cv-block">
+        <div class="cv-info">
+          <div class="cv-title">Hugo Monchâtre</div>
+          <div class="cv-sub">Dev Full Stack — React, Node.js, TypeScript</div>
+        </div>
+        <a class="btn-primary cv-btn" href="CV.pdf" download="CV_Hugo_Monchatre.pdf" target="_blank" rel="noopener noreferrer">
+          ↓ Télécharger le CV
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <span class="footer-copy">© 2026 — Hugo Monchâtre</span>
+      <div class="socials">
+        <a href="https://github.com/HugoMonchatre" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/hugo-monchatre-6a6b691b5/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://mail.google.com/mail/?view=cm&to=hugo.monchatre@gmail.com" target="_blank" rel="noopener noreferrer">hugo.monchatre@gmail.com</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Retour en haut">↑</button>
+
+  <script src="main.js"></script>
+</body>
+</html>
